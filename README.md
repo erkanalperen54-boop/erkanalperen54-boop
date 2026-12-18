@@ -1,6 +1,8 @@
+<!--
 <p align="center">
   <img src="githubgif.gif" alt="Profile header" width="1080"/>
 </p>
+-->
 
 ### Skills 
 <p align="center">
